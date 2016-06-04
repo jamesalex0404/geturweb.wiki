@@ -2,6 +2,7 @@ After trying again and again, you’re finding that all the names you thought fo
 
 The despair and disappointment have largely engulfed almost everyone at some point or other. Most of ending up with names that remotely doesn’t reflect the impressions or nature of the services or products they’re rendering to. Rest settles with longer domain names which no one even bothers to type.
 
+(cdnassets.com/getImage.php?url=www.geturweb.com&src=myUploadedImages/finalslider.jpg&t=1456576020)
 Then, the question that invariably rises: is there any way out of this condition. To which the answer – as you most of are rightly contemplating – is an immediate YES. Haven’t you heard of [domain name suggestion tools](http://www.geturweb.com/domain-registration/domain-name-suggestion-tool)? These are the tools that offer multiple alternatives to the desired name and more importantly they are all available.
 
 How domain name works?
